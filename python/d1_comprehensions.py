@@ -1,10 +1,11 @@
-for 1 something like this?- newlist = [x*x for x in range(1, 21) if x % 2 == 0]
+newlist = [x*x for x in range(1, 21) if x % 2 == 0]
 print(newlist)
 
 tools = ["spark", "kafka", "airflow", "dbt"]
 lengths_dict = {tool: len(tool) for tool in tools}
 print(lengths_dict)
 
+batches = [[1, 2], [3, 4], [5]]
 flat = [item for batch in batches for item in batch]
 print(flat)
 
