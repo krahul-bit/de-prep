@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-12-15 21:00:00",
+    "level": "ERROR",
+    "message": "3 rows had null amount"
+  },
+  {
+    "timestamp": "2026-12-15 21:00:24",
+    "level": "ERROR",
+    "message": "Connection to warehouse timed out"
+  },
+  {
+    "timestamp": "2026-12-15 21:00:27",
+    "level": "ERROR",
+    "message": "3 rows had null amount"
+  },
+  {
+    "timestamp": "2026-12-15 21:00:28",
+    "level": "ERROR",
+    "message": "Loaded 1200 rows from sales.csv"
+  }
+]

@@ -1,0 +1,30 @@
+2026-12-15 21:00:00 ERROR 3 rows had null amount
+2026-12-15 21:00:01 WARN Paid
+2026-12-15 21:00:02 INFO Paid
+2026-12-15 21:00:03 INFO 3 rows had null amount
+2026-12-15 21:00:04 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:05 INFO Paid
+2026-12-15 21:00:06 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:07 INFO Paid
+2026-12-15 21:00:08 WARN Connection to warehouse timed out
+2026-12-15 21:00:09 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:10 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:11 INFO 3 rows had null amount
+2026-12-15 21:00:12 WARN 3 rows had null amount
+2026-12-15 21:00:13 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:14 INFO Connection to warehouse timed out
+2026-12-15 21:00:15 WARN Loaded 1200 rows from sales.csv
+2026-12-15 21:00:16 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:17 INFO Paid
+2026-12-15 21:00:18 WARN Connection to warehouse timed out
+2026-12-15 21:00:19 INFO Paid
+2026-12-15 21:00:20 INFO Paid
+2026-12-15 21:00:21 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:22 INFO Connection to warehouse timed out
+2026-12-15 21:00:23 WARN 3 rows had null amount
+2026-12-15 21:00:24 ERROR Connection to warehouse timed out
+2026-12-15 21:00:25 INFO Loaded 1200 rows from sales.csv
+2026-12-15 21:00:26 WARN Loaded 1200 rows from sales.csv
+2026-12-15 21:00:27 ERROR 3 rows had null amount
+2026-12-15 21:00:28 ERROR Loaded 1200 rows from sales.csv
+2026-12-15 21:00:29 WARN Connection to warehouse timed out
