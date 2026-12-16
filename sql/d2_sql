@@ -1,0 +1,45 @@
+-- d2_basic_joins.sql
+-- LeetCode SQL 50: Basic Joins (Tue Dec 15, 2026). Dialect: Oracle
+
+-- 1378. Replace Employee ID With The Unique Identifier
+-- Pattern: LEFT JOIN keeps every employee; unique_id is NULL when there's no match
+SELECT eu.unique_id, e.name
+FROM Employees e
+LEFT OUTER JOIN EmployeeUNI eu
+    ON e.id = eu.id;
+
+
+-- 1068. Product Sales Analysis I
+SELECT p.product_name, s.year, s.price
+FROM Sales s, Product p
+WHERE s.product_id = p.product_id;
+
+
+-- 1581. Customer Who Visited but Did Not Make Any Transactions
+-- Pattern: anti-join (LEFT JOIN ... IS NULL); safer than NOT IN when NULLs exist
+SELECT v.customer_id, COUNT(*) AS count_no_trans
+FROM Visits v
+LEFT JOIN Transactions t
+    ON v.visit_id = t.visit_id
+WHERE t.visit_id IS NULL
+GROUP BY v.customer_id;
+
+
+-- 197. Rising Temperature
+-- Pattern: self-join on the previous day (Oracle DATE arithmetic: date - 1)
+SELECT a.id
+FROM Weather a, Weather b
+WHERE a.recordDate - 1 = b.recordDate
+  AND a.temperature > b.temperature;
+
+
+-- 1661. Average Time of Process per Machine
+-- Trick: end = +timestamp, start = -timestamp. AVG divides by row count,
+-- which is 2 rows per process, so multiply by 2 to average per process.
+-- Assumes every process has exactly one start and one end row.
+SELECT machine_id,
+       ROUND(AVG(CASE WHEN activity_type = 'end'
+                      THEN timestamp
+                      ELSE -timestamp END) * 2, 3) AS processing_time
+FROM Activity
+GROUP BY machine_id;
