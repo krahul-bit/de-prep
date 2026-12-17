@@ -1,0 +1,47 @@
+[
+  {
+    "order_id": 1,
+    "items": [
+      {
+        "sku": "A1",
+        "qty": 2,
+        "price": 10.0
+      },
+      {
+        "sku": "B2",
+        "qty": 1,
+        "price": 25.0
+      }
+    ]
+  },
+  {
+    "order_id": 2,
+    "items": [
+      {
+        "sku": "C1",
+        "qty": 22,
+        "price": 11.0
+      },
+      {
+        "sku": "D2",
+        "qty": 11,
+        "price": 22.0
+      }
+    ]
+  },
+  {
+    "order_id": 3,
+    "items": [
+      {
+        "sku": "E1",
+        "qty": 20,
+        "price": 100.0
+      },
+      {
+        "sku": "F1",
+        "qty": 10,
+        "price": 250.0
+      }
+    ]
+  }
+]
